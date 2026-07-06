@@ -1,0 +1,42 @@
+/* ─────────────────────────────────────────────
+   responsive.css — Mobile / Tablet Overrides
+   ───────────────────────────────────────────── */
+
+@media (max-width: 1100px) {
+  .right-panel { display: none !important; }
+  .page-container { gap: 20px; }
+}
+
+@media (max-width: 900px) {
+  .page-container { padding: 16px; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.4rem; }
+}
+
+@media (max-width: 768px) {
+  .sidebar { display: none !important; }
+  .main-wrapper { margin-left: 0 !important; padding-bottom: 62px; }
+  .topbar { left: 0; padding: 0 14px; }
+  .topbar-search-wrap { max-width: 200px; }
+  .mobile-nav { display: flex !important; }
+  .page-container { padding: 12px; flex-direction: column; }
+  .modal-overlay { align-items: flex-end; padding: 0; }
+  .modal-box {
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+    max-width: 100%;
+    max-height: 85vh;
+    animation: slideUpModal 0.22s cubic-bezier(0.16,1,0.3,1);
+  }
+}
+
+@keyframes slideUpModal {
+  from { transform: translateY(100%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 14px; }
+  .btn-lg { height: 40px; font-size: 0.875rem; }
+  .topbar-search-wrap { display: none; }
+  .topbar { justify-content: space-between; }
+}
